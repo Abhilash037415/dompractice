@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="supercontainer">
+      <div class="container">
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+      </div>
+    </div>
+
+    <script>
+      let tiles = document.querySelectorAll(".tile");
+      let colors = [
+        "crimson",
+        "coral",
+        "salmon",
+        "tomato",
+        "orchid",
+        "turquoise",
+        "aquamarine",
+        "chartreuse",
+        "lavender",
+        "plum",
+        "khaki",
+        "beige",
+        "mintcream",
+        "skyblue",
+        "deepskyblue",
+        "midnightblue",
+        "royalblue",
+        "darkslategray",
+        "forestgreen",
+        "seagreen",
+        "springgreen",
+        "hotpink",
+      ];
+
+      var prev = null;
+
+      tiles.forEach((tile) => {
+        tile.addEventListener("click", function () {
+          tiles.forEach((t) => (t.style.backgroundColor = "white"));
+          tile.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
+        });
+      });
+    </script>
+  </body>
+</html>
