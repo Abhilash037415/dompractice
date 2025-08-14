@@ -19,8 +19,8 @@
 }
 
 .supercontainer {
-  height: 100vh; /* full window height */
+  height: 100vh;
   display: flex;
-  align-items: center; /* vertical center */
-  justify-content: center; /* horizontal center */
+  align-items: center;
+  justify-content: center;
 }
